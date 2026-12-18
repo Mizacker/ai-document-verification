@@ -6,7 +6,7 @@
 ![Claude](https://img.shields.io/badge/Claude-vision-D97757?logo=anthropic&logoColor=white)
 ![Make.com](https://img.shields.io/badge/Make.com-router-6D00CC?logo=make&logoColor=white)
 
-Built for [Neighborhood Value Plus](https://neighborhoodvalueplus.com) (NVP+), where membership depends on the neighborhood a person lives in.
+Built for [Neighborhood Value Plus](https://neighborhoodvalueplus.com), where membership depends on the neighborhood a person lives in.
 
 ## At a glance
 
@@ -18,7 +18,7 @@ Built for [Neighborhood Value Plus](https://neighborhoodvalueplus.com) (NVP+), w
 
 ## The problem
 
-NVP+ services are for people who live in a given neighborhood, so new members upload a proof of address, such as a utility bill. Checking every document by hand is slow, and it delays people who are plainly eligible.
+Neighborhood Value Plus services are for people who live in a given neighborhood, so new members upload a proof of address, such as a utility bill. Checking every document by hand is slow, and it delays people who are plainly eligible.
 
 ## The solution
 
@@ -26,7 +26,7 @@ NVP+ services are for people who live in a given neighborhood, so new members up
 2. Claude reads it and returns structured JSON: name, address, document type, a **confidence** rating, a short **reason**, and whether it **matches** what the member entered.
 3. A router picks the next step:
    - **Verified:** a clear, high-confidence match is approved right away.
-   - **Manual review:** anything unclear, low-confidence or not matching goes to a person on the NVP+ team.
+   - **Manual review:** anything unclear, low-confidence or not matching goes to a person on the Neighborhood Value Plus team.
 
 ## Architecture
 
@@ -53,7 +53,7 @@ flowchart LR
 
 ## Privacy
 
-Documents and extracted details stay inside NVP+ systems. This repository holds no real documents, names or addresses.
+Documents and extracted details stay inside Neighborhood Value Plus systems. This repository holds no real documents, names or addresses.
 
 ## Next steps
 
